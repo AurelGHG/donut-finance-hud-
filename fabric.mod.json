@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "donut-finance-hud",
+	"version": "${version}",
+	"name": "Donut Finance HUD",
+	"description": "Kleine Finanz-Anzeige oben links: Tagesbilanz in Gruen/Rot, aufklappbar nach Gekauft, Verkauft, Bezahlt und Erhalten.",
+	"authors": ["du"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["de.donutfinance.FinanceHudMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
